@@ -2,8 +2,8 @@
 # version and sha256 for each release and pushes the result to the tap.
 # Change it here: the tap's copy is overwritten.
 cask "reeve" do
-  version "0.2.1"
-  sha256 "702ea3a7bd192774b301b69091f3dbbd7c0f52b01c04712bd1390f8e38683d1f"
+  version "0.2.2"
+  sha256 "673212ddaf57d4eaa4387b0978ab7b8068d42c5b4c9c0c216c7782dd7c2a1717"
 
   url "https://github.com/ryanbrunner/reeve-terminal/releases/download/v#{version}/Reeve.zip"
   name "Reeve"
